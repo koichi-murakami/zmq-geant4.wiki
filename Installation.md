@@ -10,7 +10,7 @@
 ## Building library
 There is a `configure` script wrapping `CMakeLists.txt`. It can take several options to set building parameters.
 ~~~~
-$ ./configure --help
+$ configure --help
 
 `configure' cmake configure script for G4Bench apps.
 
@@ -26,7 +26,7 @@ Fine tuning of the library build:
   --with-geant4-dir=DIR     Geant4 installed dir [config.cmake]
 
 Enable/disable options: prefix with either --enable- or --disable-
-  vis      OpenGL support [enable]
+  vis      OpenGL support [disable]
   opt      optimization (O3) [enable]
   debug    debug mode [disable]
   dev      development mode [config.cmake/disable]
