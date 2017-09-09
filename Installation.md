@@ -4,6 +4,8 @@
 * `CMake` : >= 3.8
 * `GCC` : >= 4.8.5, C++11 support
 
+## Patching Geant4 code
+Replace the original `G4VBasicShell.cc` with [patches/G4VBasicShell.cc](zmq-geant4/patches/G4VBasicShell.cc). 
 
 ## Building library
 There is a `configure` script wrapping `CMakeLists.txt`. It can take several options to set building parameters.
