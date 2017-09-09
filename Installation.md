@@ -2,6 +2,7 @@
 
 ## Dependencies
 * `Geant4` : >= 10.3
+* `ZMQ` : >= 4.1, C++, Python binding
 * `CMake` : >= 3.8
 * `GCC` : >= 4.8.5, C++11 support
 
