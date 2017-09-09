@@ -48,6 +48,15 @@ $ make install
 ...
 ~~~~
 
+## Change in `main()`
+Use G4ZMQServer as an alternative UI session, like
+
+~~~~
+G4ZMQServer* zmq_session = new G4ZMQServer();
+zmq_session-> SetEndpoint(endpoint);
+zmq_session -> SessionStart();   // start message passing
+~~~~
+
 ## Change in CMakeLists.txt
 
 Add libraries (`G4zeromq` and `zmq`) to a cmake file for your app like,
