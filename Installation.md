@@ -48,6 +48,13 @@ $ make install
 ...
 ~~~~
 
+## Change in `CMakeLists.txt`
+
+Add library to a cmake file in your app like,
+
+~~~~
+target_link_libraries(${APP_NAME} ${GEANT4_LIBRARIES} G4zeromq zmq)
+~~~~
 
 ## Running
 You need to set Geant4 environment variables to specify the paths for data tables, to run applications. 
