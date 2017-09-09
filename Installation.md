@@ -53,8 +53,12 @@ Use G4ZMQServer as an alternative UI session in your `main()`, like
 
 ~~~~
 G4ZMQServer* zmq_session = new G4ZMQServer();
-zmq_session-> SetEndpoint(endpoint); // endpoint is like tcp::<network interface>:<port>
-zmq_session -> SessionStart();   // start message passing
+
+// endpoint is like tcp://<network interface>:<port>
+// default is tcp://127.0.0.1:5555
+zmq_session-> SetEndpoint(endpoint);
+
+zmq_session -> SessionStart();
 ~~~~
 
 ## Change in CMakeLists.txt
