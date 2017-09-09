@@ -1,5 +1,3 @@
-## How to install
-
 ## Dependencies
 * `Geant4` : >= 10.3
 * `ZMQ` : >= 4.1, C++, Python binding
