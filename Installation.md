@@ -7,7 +7,7 @@
 * `GCC` : >= 4.8.5, C++11 support
 
 
-## Install instructions
+## Building library
 There is a `configure` script wrapping `CMakeLists.txt`. It can take several options to set building parameters.
 ~~~~
 $ ./configure --help
