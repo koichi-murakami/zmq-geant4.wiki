@@ -48,9 +48,9 @@ $ make install
 ...
 ~~~~
 
-## Change in `CMakeLists.txt`
+## Change in CMakeLists.txt
 
-Add library to a cmake file in your app like,
+Add libraries (`G4zeromq` and `zmq`) to a `cmake` file for your app like,
 
 ~~~~
 target_link_libraries(${APP_NAME} ${GEANT4_LIBRARIES} G4zeromq zmq)
