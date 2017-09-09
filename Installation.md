@@ -10,7 +10,7 @@
 ## Building library
 There is a `configure` script wrapping `CMakeLists.txt`. It can take several options to set building parameters.
 ~~~~
-$ configure --help
+$ ./configure --help
 
 `configure' cmake configure script for G4Bench apps.
 
