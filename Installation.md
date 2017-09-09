@@ -5,7 +5,7 @@
 * `GCC` : >= 4.8.5, C++11 support
 
 ## Patching Geant4 code
-Replace the original `G4VBasicShell.cc` with [patches/G4VBasicShell.cc](https://github.com/koichi-murakami/zmq-geant4/blob/master/patches/G4VBasicShell.cc), and rebuild Geant4 library to fix the problem with run-time
+Replace the original `G4VBasicShell.cc` (interfaces/common/src/) with [patches/G4VBasicShell.cc](https://github.com/koichi-murakami/zmq-geant4/blob/master/patches/G4VBasicShell.cc), and rebuild Geant4 library to fix the problem with run-time
 error of UI session when typing `ls`. 
 
 ## Building library
