@@ -65,7 +65,7 @@ zmq_session -> SessionStart();
 
 ## Change in CMakeLists.txt
 
-Add libraries (`_G4zeromq_` and `_zmq_`) to `target_link_libraries()` in the cmake file for your app, like
+Add libraries (_G4zeromq_ and _zmq_) to `target_link_libraries()` in the cmake file for your app, like
 
 ~~~~
 target_link_libraries(${APP_NAME} ${GEANT4_LIBRARIES} G4zeromq zmq)
