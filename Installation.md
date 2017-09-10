@@ -51,7 +51,7 @@ $ make install
 ~~~~
 
 ## Change in main()
-Use G4ZMQServer as an alternative UI session in your `main()`, like
+Use `G4ZMQServer` as an alternative UI session in your `main()`, like
 
 ~~~~
 G4ZMQServer* zmq_session = new G4ZMQServer();
